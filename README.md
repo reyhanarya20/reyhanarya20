@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/Dhorq/Dhorq/blob/main/black-with-light-coding-alike.gif" alt="logo" width="100%"/>
+  <img src="https://github.com/reyhanarya20/reyhanarya20/blob/main/datagif.gif" alt="logo" width="100%"/>
 </p>
 
 <h1 align="center">Sup y'all, it's yo boy HAN ˙ᵕ˙</h1>
